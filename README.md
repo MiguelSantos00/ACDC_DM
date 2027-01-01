@@ -25,7 +25,7 @@ ACDC is a coworking company. This project segments its 15,046 members by their v
 | `data/raw/` | Original dataset, never modified |
 | `data/clean/` | Datasets created by the notebooks. They are not in the repository, only the saved UMAP maps are |
 | `Delivery1_EDA/` | Notebook, slides, dashboard and helper functions of Delivery 1 |
-| `Delivery2_Clustering/` | Notebook and figures of Delivery 2 |
+| `Delivery2_Clustering/` | Notebook, helper functions and figures of Delivery 2 |
 
 ---
 

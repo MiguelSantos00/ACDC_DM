@@ -12,6 +12,7 @@ The second phase of the ACDC member segmentation project. We filled the missing 
 | File | What it is |
 |---|---|
 | `Group55_Clustering_Code.ipynb` | The notebook with the whole analysis, executed with all outputs |
+| `clustering.py` | Functions and shared settings the notebook imports: imputation methods, clustering tests, charts and animations |
 | `figures/animations/` | Animations of the notebook (GIF) with a static version of each one (PNG): K-Means converging, the outliers joining the segments, and the effect of the fuzzifier |
 
 The notebook also uses these files from the rest of the repository:
